@@ -1,15 +1,17 @@
 # LarpBench
 
-Menu F4 dentro do jogo para testes de desempenho padronizados: as mesmas 6 rotas, hora, clima e velocidade em qualquer máquina, para que os resultados possam ser comparados. O código-fonte está em https://github.com/NaoNerfaMeuQ/larp-neo-xess-rtx3060/tree/main/bench (GPL-3.0-or-later).
+[Português](README.pt-BR.md)
 
-## Instalar
-Com o jogo fechado, copie a pasta `mods\` para dentro da pasta do Neo (ao lado de `bin\`). No jogo, F4 abre o menu. Feito para o jogo build 1.0.2.1.
+In-game F4 menu for standardized performance tests: the same 6 routes, time of day, weather and speed on every machine, so results can be compared. Source code: https://github.com/NaoNerfaMeuQ/larp-neo-xess-rtx3060/tree/main/bench (GPL-3.0-or-later).
 
-- `mods\LarpBench.dll` - o mod
-- `mods\LarpBench.ini` - hora, clima, velocidade e aquecimento
-- `mods\route-1..6.txt` - as rotas
-- `bench-fps.ps1` - junta o relatório (`mods\bench\bench-*.txt`) com `logs\play.log` e mostra o FPS por cena
+## Install
+With the game closed, copy the `mods\` folder into your Neo folder (next to `bin\`). In game, F4 opens the menu. Made for game build 1.0.2.1.
 
-Uso: `powershell -ExecutionPolicy Bypass -File bench-fps.ps1 -Report mods\bench\bench-AAAAMMDD-HHMMSS.txt -Log logs\play.log`
+- `mods\LarpBench.dll` - the mod
+- `mods\LarpBench.ini` - time of day, weather, route speed, warm-up
+- `mods\routes\route-1..6.txt` - the routes (plain text: `t_ms x y z yaw pitch`)
+- `bench-fps.ps1` - joins the report (`mods\bench\bench-*.txt`) with `logs\play.log` and prints FPS per scene
 
-O bench só mede; não altera gráficos nem memória.
+Usage: `powershell -ExecutionPolicy Bypass -File bench-fps.ps1 -Report mods\bench\bench-YYYYMMDD-HHMMSS.txt -Log logs\play.log`
+
+The bench only measures; it does not change graphics or memory settings.
